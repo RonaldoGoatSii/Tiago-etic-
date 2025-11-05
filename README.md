@@ -1,0 +1,1 @@
+Viver é uma aventura constante, uma viagem que nunca se sabe onde vai dar. A cada novo passo, encontramos desafios, alegrias e, muitas vezes, descobertas inesperadas. A vida não é uma linha reta; é mais como um rio que serpenteia através de montanhas e vales, adaptando-se aos contornos do terreno.cd
